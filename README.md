@@ -27,6 +27,24 @@
 | Includes UTD 24 journal figure profiles and publication checks. | 内置 UTD 24 本期刊图表 profile 与投稿质量门。 |
 | Keeps the scholar in the loop. | 强调研究者主导，不伪造数据、引用或结论。 |
 
+## DeepSeek Harness 安装（本分支）
+
+本分支在完整保留上游项目的基础上，加入了 DeepSeek Harness（DSH）插件清单。安装后，17 个 `mgmt-paper-*` 技能会进入 DSH 技能目录，可由模型按需调用，也可通过 `/` 显式调用。
+
+```sh
+dsh plugin --profile web add "github:koi2607/MGMT-Paper-Skills#v0.1.0"
+```
+
+如果 `dsh` 不在 PATH 中：
+
+```sh
+npx --yes @deepseek-ai/dsh plugin --profile web add "github:koi2607/MGMT-Paper-Skills#v0.1.0"
+```
+
+安装需要 Git 和 pnpm 可用。完成后重启对应的 DSH profile，在输入框键入 `/` 检查 `mgmt-paper-*` 技能。`v0.1.0` 版本引用用于复现同一版本。
+
+DSH 安装包的 `files` 清单只收集 17 个技能及其模板、参考资料和脚本，不会安装或配置上游的独立 MCP 服务。原项目的 Codex / Claude 安装方式保持不变。
+
 ## Quick Start / 快速开始
 
 Dry run first / 先预演安装：

@@ -1,0 +1,4 @@
+# Register this package's host-wide skill provider with DeepSeek Harness.
+- insert:
+    - id: mgmt-paper-skills
+      name: dsh-mgmt-paper-skills

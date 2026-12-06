@@ -1,0 +1,78 @@
+{
+  "name": "dsh-mgmt-paper-skills",
+  "version": "0.1.0",
+  "description": "十七个管理学科研与论文写作技能，打包为一个可安装的 DeepSeek Harness 插件。",
+  "license": "Apache-2.0",
+  "author": "MGMT-Paper-Skills Contributors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/koi2607/MGMT-Paper-Skills.git"
+  },
+  "homepage": "https://github.com/koi2607/MGMT-Paper-Skills#readme",
+  "bugs": {
+    "url": "https://github.com/koi2607/MGMT-Paper-Skills/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./skills/*": "./*"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "install-dsh.sh",
+    "test/*.test.mjs",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "third-party-licenses/*.txt",
+    "mgmt-paper-causal-methods",
+    "mgmt-paper-charts",
+    "mgmt-paper-data-cleaning",
+    "mgmt-paper-diagrams",
+    "mgmt-paper-grants",
+    "mgmt-paper-journal-figures",
+    "mgmt-paper-manuscript-package",
+    "mgmt-paper-mixed-methods",
+    "mgmt-paper-nsfc",
+    "mgmt-paper-project-management",
+    "mgmt-paper-publication-figures",
+    "mgmt-paper-qualitative",
+    "mgmt-paper-reviewer-simulation",
+    "mgmt-paper-spss",
+    "mgmt-paper-style-benchmark",
+    "mgmt-paper-tables",
+    "mgmt-paper-writing"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node --check index.js && node --check test/skills.test.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "skills",
+    "agent-skills",
+    "management-research",
+    "academic-writing",
+    "economics",
+    "nsfc"
+  ],
+  "engines": {
+    "node": ">=18",
+    "dsh": "^0.2.1-rc.2"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

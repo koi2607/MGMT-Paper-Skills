@@ -1,0 +1,15 @@
+MGMT-Paper-Skills for DeepSeek Harness
+Copyright 2026 MGMT-Paper-Skills Contributors
+
+The seventeen mgmt-paper-* skill directories and the original MGMT-Paper-Skills
+content are licensed under Apache-2.0; see LICENSE and the license notices inside
+individual skills.
+
+The packaged DeepSeek Harness skill-provider implementation in index.js is
+adapted from @sredevopsorg/dsh-skills:
+https://github.com/sredevopsorg/dsh-plugins/tree/main/plugins/skills
+Copyright (c) 2026 sredevopsorg
+Licensed under the MIT License; see third-party-licenses/sredevopsorg-MIT.txt.
+
+The DSH package adaptation preserves the original skill documents and resources.
+No standalone MCP servers from the source repository are included.
